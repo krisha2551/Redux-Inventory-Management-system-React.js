@@ -1,16 +1,78 @@
-# React + Vite
+📦 Inventory Management System (React + Redux Toolkit)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Inventory Management System built using React JS, Redux Toolkit, and Vite.
+This application helps manage products, track stock levels, and calculate total valuation in a clean dashboard UI.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+➕ Add new products
 
-## React Compiler
+📊 Live inventory statistics
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+💰 Total valuation calculation
 
-## Expanding the ESLint configuration
+📈 High stock & 📉 Low stock detection
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🗑 Delete products
+
+⚡ Fast performance with Vite
+
+🎨 Clean modern UI design
+
+🧠 State management using Redux Toolkit
+
+🛠 Tech Stack
+
+| Technology    | Usage            |
+| ------------- | ---------------- |
+| React JS      | Frontend UI      |
+| Redux Toolkit | State Management |
+| Vite          | Build Tool       |
+| CSS           | Styling          |
+| React Icons   | Icons            |
+
+📁 Project Structure
+
+src/
+│
+├── components/
+│   ├── InventoryStats.jsx
+│   ├── ProductForm.jsx
+│   └── ProductList.jsx
+│
+├── features/
+│   └── product/
+│       └── productSlice.js
+│
+├── store/
+│   └── store.js
+│
+├── App.jsx
+├── main.jsx
+├── index.css
+
+📊 Dashboard Includes
+
+| Card            | Description                     |
+| --------------- | ------------------------------- |
+| All Product     | Total number of products        |
+| Total Valuation | Total stock value (Qty × Price) |
+| High Stocks     | Products with high quantity     |
+| Low Stocks      | Products running low            |
+
+🖼️ UI Preview
+
+![alt text](image.png)
+
+🧠 How It Works
+
+✔ Product data is stored in Redux store
+
+✔ Inventory statistics are auto-calculated
+
+✔ UI updates instantly on every action
+
+⚙️ Installation & Run
+
+npm install
+npm run dev
