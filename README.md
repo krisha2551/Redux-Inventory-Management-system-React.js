@@ -3,6 +3,11 @@
 A modern Inventory Management System built using React JS, Redux Toolkit, and Vite.
 This application helps manage products, track stock levels, and calculate total valuation in a clean dashboard UI.
 
+
+🖼️ UI Preview
+
+<img width="1920" height="1131" alt="image" src="https://github.com/user-attachments/assets/56d5959b-f7f6-499b-a381-32d22b8f39fa" />
+
 🚀 Features
 
 ➕ Add new products
@@ -59,10 +64,6 @@ src/
 | Total Valuation | Total stock value (Qty × Price) |
 | High Stocks     | Products with high quantity     |
 | Low Stocks      | Products running low            |
-
-🖼️ UI Preview
-
-![alt text](image.png)
 
 🧠 How It Works
 
